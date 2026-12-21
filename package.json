@@ -1,0 +1,13 @@
+{
+  "name": "certeiro-scs",
+  "version": "1.0.0",
+  "description": "Certeiro — preparatório para a AWS Certified Security – Specialty (SCS-C03). DIAS · Dados · IA · Segurança. Front estático + API FastAPI em imagem única (Render ou AWS App Runner).",
+  "author": "Erick Dias Pessoa <ds.erickdias@gmail.com>",
+  "license": "MIT",
+  "private": true,
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/erickdias10/Certeiro_Specialist.git"
+  },
+  "homepage": "https://github.com/erickdias10/Certeiro_Specialist#readme"
+}

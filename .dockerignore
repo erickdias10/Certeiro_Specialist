@@ -1,0 +1,10 @@
+.git
+.github
+README.md
+CHANGELOG.md
+render.yaml
+**/__pycache__
+**/*.pyc
+.env
+.env.*
+!.env.example

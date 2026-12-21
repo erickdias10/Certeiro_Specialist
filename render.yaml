@@ -1,0 +1,18 @@
+# Certeiro · DIAS — Blueprint do Render (plano gratuito)
+# O Render permite um único Postgres gratuito por conta. O Certeiro usa uma tabela própria (certeiro_kv),
+# então pode compartilhar um banco existente: informe a "Internal Database URL" em DATABASE_URL.
+services:
+  - type: web
+    name: certeiro-scs
+    runtime: docker
+    plan: free
+    region: virginia
+    dockerfilePath: ./Dockerfile
+    dockerContext: .
+    dockerCommand: /app/docker-entrypoint.sh
+    healthCheckPath: /health
+    envVars:
+      - key: DATABASE_URL
+        sync: false
+      - key: SYNC_SECRET
+        sync: false
