@@ -7,7 +7,7 @@ Conteúdo: 420 questões (197 de treino, 130 em 2 simulados reservados, 15 de fu
 ## Diferenças em relação ao app de Developer
 
 - Progresso separado: linha `progress_scs` na tabela `certeiro_kv`. Pode usar o mesmo banco sem misturar os dados.
-- Serviço no Render: `certeiro-scs`. Cache do navegador: `certeiro-scs-v3`.
+- Serviço no Render: `certeiro-scs`. Cache do navegador: `certeiro-scs-v5`.
 - Repositório: https://github.com/erickdias10/Certeiro_Specialist
 
 ## Publicar no Render

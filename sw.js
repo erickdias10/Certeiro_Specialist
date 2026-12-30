@@ -1,5 +1,5 @@
 // Certeiro · DIAS — cache para abrir o app na hora, mesmo com o servidor gratuito "dormindo" ou sem internet.
-const CACHE = "certeiro-scs-v3";
+const CACHE = "certeiro-scs-v5";
 const CORE = ["/", "/manifest.webmanifest", "/assets/certeiro.svg", "/assets/icon-192.png"];
 self.addEventListener("install", (e) => { e.waitUntil(caches.open(CACHE).then((c) => c.addAll(CORE))); self.skipWaiting(); });
 self.addEventListener("activate", (e) => {

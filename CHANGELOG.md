@@ -1,5 +1,17 @@
 # Changelog
 
+## [2.3.0] - 2026-12-29
+
+- Importação de simulados próprios para o aparelho, fora dos treinos até serem feitos.
+- Medição de 30 questões ou inteira, com relógio e nota sem chute.
+- Cinco questões importadas com gabarito contestado ficam fora da nota.
+
+## [2.2.0] - 2026-12-29
+
+- Simulados 1 e 2 reescritos: 130 questões originais em nível de prova, com explicação de cada alternativa.
+- Simulado com correção na hora: mostra o erro, a correta, o raciocínio e o conceito; tem pausa e separa acerto de chute.
+- As 130 questões antigas dos simulados passaram para o treino.
+
 ## [2.1.0] - 2026-12-28
 
 - Plano intensivo de 28 a 31/12, com aulas selecionadas do curso da Udemy (somente título e duração).
